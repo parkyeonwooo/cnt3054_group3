@@ -1,0 +1,8 @@
+kote_init_s3: init models/kote_for_easygoing_people, seed 3, 학습 1568 / 검증 392 / holdout 962, 장치 mps, lr 3e-05, bs 16, epochs 6
+epoch 1: train loss 1.1940, 검증 macro-F1 0.5222
+epoch 2: train loss 0.8140, 검증 macro-F1 0.6192
+epoch 3: train loss 0.5228, 검증 macro-F1 0.6553
+epoch 4: train loss 0.2961, 검증 macro-F1 0.6628
+epoch 5: train loss 0.1717, 검증 macro-F1 0.6708
+epoch 6: train loss 0.1123, 검증 macro-F1 0.6788
+선택한 검증 macro-F1 0.6788

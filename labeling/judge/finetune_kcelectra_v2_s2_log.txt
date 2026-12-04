@@ -1,0 +1,8 @@
+kcelectra_v2_s2: init models/KcELECTRA-base-v2022, seed 2, 학습 1568 / 검증 392 / holdout 962, 장치 mps, lr 3e-05, bs 16, epochs 6
+epoch 1: train loss 1.2962, 검증 macro-F1 0.4931
+epoch 2: train loss 0.8984, 검증 macro-F1 0.6236
+epoch 3: train loss 0.5825, 검증 macro-F1 0.6501
+epoch 4: train loss 0.3299, 검증 macro-F1 0.6750
+epoch 5: train loss 0.1876, 검증 macro-F1 0.6674
+epoch 6: train loss 0.1153, 검증 macro-F1 0.6552
+선택한 검증 macro-F1 0.6750
